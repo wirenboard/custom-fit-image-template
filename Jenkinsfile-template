@@ -1,1 +1,1 @@
-buildCustomFit defaultBuildArgs: '7x bullseye wb-xxxx'
+buildCustomFit defaultBuildArgs: '8x trixie wb-2609'

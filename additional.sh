@@ -23,6 +23,7 @@ set -ex
 # apt-get install -y crudini
 
 ## Change wb-ap SSID
+# mkdir -p /etc/systemd/system/NetworkManager.service.d
 # crudini --set /etc/systemd/system/NetworkManager.service.d/override.conf \
 #   Service Environment "WB_AP_SSID_PREFIX=<my-ap-prefix>"
 
@@ -35,4 +36,6 @@ set -ex
 #   wifi-security wps-method 1
 
 ## Cleanup
-# apt-get remove -y crudini
+# apt-get remove -y --autoremove crudini
+# apt-get autoclean
+# apt-get clean
